@@ -1,0 +1,12 @@
+admin
+administrator
+root
+user
+guest
+test
+msfadmin
+service
+ftp
+oracle
+postgres
+mysql
