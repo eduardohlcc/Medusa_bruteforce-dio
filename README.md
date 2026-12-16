@@ -18,9 +18,6 @@ Antes de iniciar os testes, validei a conectividade entre as máquinas com `ping
 ```text
 .
 ├── README.md
-├── wordlists/
-│   ├── users.txt        # Lista enxuta de usuários comuns e padrão do sistema
-│   └── passwords.txt    # Senhas fracas usadas para validar os cenários
-├── scripts/
-│   └── run_medusa_lab.sh
-└── images/              # Capturas de tela dos comandos e resultados
+├─── users.txt       # Lista enxuta de usuários comuns e padrão do sistema
+│── passwords.txt    # Senhas fracas usadas para validar os cenários
+└── images/          # Capturas de tela dos comandos e resultados
