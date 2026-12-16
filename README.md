@@ -16,8 +16,8 @@ Antes de iniciar os testes, validei a conectividade entre as máquinas com `ping
 ## Estrutura do Projeto
 
 ```text
-.
 ├── README.md
-├─── users.txt       # Lista enxuta de usuários comuns e padrão do sistema
-│── passwords.txt    # Senhas fracas usadas para validar os cenários
-└── images/          # Capturas de tela dos comandos e resultados
+├── wordlists/
+│   ├── users.txt        # Lista enxuta de usuários comuns e padrão do sistema
+│   └── passwords.txt    # Senhas fracas usadas para validar os cenários
+└── images/              # Capturas de tela dos comandos e resultados
